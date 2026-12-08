@@ -1,0 +1,20 @@
+{
+  "rows": 41188,
+  "columns": 22,
+  "input_features": 21,
+  "yes_count": 4640,
+  "yes_rate": 0.11265417111780131,
+  "missing_values": 0,
+  "unknown_counts": {
+    "job": 330,
+    "marital": 80,
+    "education": 1731,
+    "default": 8597,
+    "housing": 990,
+    "loan": 990
+  },
+  "duplicate_rows": 12,
+  "pdays_999_share": 0.9632174419733903,
+  "duration_mean_yes": 553.1911637931034,
+  "duration_mean_no": 220.84480682937507
+}

@@ -1,0 +1,27 @@
+{
+  "Logistic Regression": {
+    "C": 0.6553013900933984,
+    "class_weight": "balanced"
+  },
+  "Random Forest": {
+    "class_weight": "balanced_subsample",
+    "max_depth": 10,
+    "max_features": 0.3,
+    "min_samples_leaf": 28,
+    "n_estimators": 170
+  },
+  "Gradient Boosting": {
+    "l2_regularization": 0.06338653441536259,
+    "learning_rate": 0.020620298925997784,
+    "max_iter": 188,
+    "max_leaf_nodes": 21,
+    "min_samples_leaf": 28
+  },
+  "Neural Network (MLP)": {
+    "alpha": 0.012604664585649461,
+    "hidden_layer_sizes": [
+      64
+    ],
+    "learning_rate_init": 0.0006170217483403154
+  }
+}
