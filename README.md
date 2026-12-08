@@ -60,7 +60,7 @@ Figures are in `results/full/` (`fig_roc_pr.png`, `fig_gains.png`, `fig_importan
 Python 3.13 (tested on 3.13). From a fresh clone:
 
 ```bash
-git clone <this repository URL>
+git clone <https://github.com/isaacsamuel905/bank-marketing-ml.git>
 cd bank-marketing-ml
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
